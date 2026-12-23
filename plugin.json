@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "engineering-course-design-skill",
+  "description": "A full-course skill and six single skills that lead an instructor step by step through designing or redesigning a course: learning objectives, prior knowledge, assessments, rubrics and feedback, active learning activities, and lesson plans. Written for engineering courses; they also work for other college courses.",
+  "author": {
+    "name": "Kedi Yan"
+  },
+  "repository": "https://github.com/KediYan/engineering-course-design-skill",
+  "keywords": ["course design", "teaching", "engineering education", "learning objectives", "assessment", "rubrics", "active learning", "lesson plans"]
+}

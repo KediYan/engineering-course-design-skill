@@ -1,0 +1,14 @@
+{
+  "name": "engineering-course-design-skill",
+  "description": "Skills that help instructors design or redesign college courses.",
+  "owner": {
+    "name": "Kedi Yan"
+  },
+  "plugins": [
+    {
+      "name": "engineering-course-design-skill",
+      "source": "./",
+      "description": "A full-course skill and six single skills that lead an instructor step by step through designing or redesigning a course: learning objectives, prior knowledge, assessments, rubrics and feedback, active learning activities, and lesson plans. Written for engineering courses; they also work for other college courses."
+    }
+  ]
+}
